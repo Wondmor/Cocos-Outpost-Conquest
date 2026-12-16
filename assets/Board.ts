@@ -57,7 +57,7 @@ export class Board extends Component {
         for(let x=-430;x<=430;x+=32)for(let y=-120;y<190;y+=32){
             g.fillColor=color('#305262');g.circle(x,y,1.4);g.fill();
         }
-        this.text('北境  /  三关争夺',-339,232,25,gold);
+        this.text('据点争夺',-339,232,25,gold);
         this.box(394,232,128,42,'#294455',()=>{this.game=new Game()});
         this.text('重新开始',394,232);
         for(const p of a.posts)for(const q of a.posts)if(p.id<q.id){
